@@ -1,0 +1,7 @@
+transformers==4.50.1 
+librosa 
+flash-attn
+torch
+accelerate
+sentencepiece
+pydub
